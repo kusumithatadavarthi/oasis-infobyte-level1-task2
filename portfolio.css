@@ -1,0 +1,33 @@
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    background: #eef2f7;
+    color: #333;
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.about {
+    background: #16a34a;
+    color: white;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    margin: 10px 0;
+}
+
+.project {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    width: 60%;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
